@@ -21,6 +21,8 @@ githubta githubtaki proje eski halinde gözüküyor ise aşağıdaki üç soruya
 2-) commit oluşturulmuş mu?
 3-) doğru branche push edilmiş mi?
 
-
+***Bir üye raporu eklediğimizi düşünelim rapor içeriği değişebilir ama  yönetici aynı menüyü ve alt bilgiyi görmelidir. o halde 3 ortak parçayı her syafada kopyalamaya gerek yok.
+***Bu düzenleme yazılım mimarisi dersindeki sorumlulukların ayrılması düşüncesinin arayüz karşılığıdır. 
+***dosya sayısının artması kendi başına kazanç değildir. hangi dosyanın neden ayrıldığını açıklayabiliyorsak bu düzen işe yarıyordur.
 
 

@@ -1,186 +1,28 @@
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
-  background: #f6f4ee;
+  background: #f5f5f5;
   color: #172b23;
 }
 
 .dashboard {
   width: min(92%, 960px);
   margin: 40px auto;
-  background: #e6ece6;
-  padding: 32px;
-  border-radius: 20px;
-  box-sizing: border-box;
-}
-
-.dashboard-header {
-  margin-bottom: 24px;
-}
-
-.studio-name {
-  margin: 0 0 6px 0;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: #4b5563;
-}
-
-.dashboard-header h1 {
-  margin: 0;
-  font-size: 2rem;
-  font-weight: 700;
-  color: #172b23;
 }
 
 .stats {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
-  margin-bottom: 32px;
+  gap: 12px;
 }
 
-/* From Uiverse.io by Yaya12085 (Proje düzenine uyarlandı) */
-.card {
-  flex: 1 1 220px;
-  padding: 1.15rem;
-  background-color: #ffffff;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
-  border-radius: 20px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+.stats article {
+  flex: 1 1 150px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #ffffff;
 }
 
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 24px -4px rgba(0, 0, 0, 0.12);
-}
-
-.title {
-  display: flex;
-  align-items: center;
-}
-
-.title span {
-  position: relative;
-  padding: 0.5rem;
-  background-color: #10B981;
-  width: 1.5rem;
-  height: 1.5rem;
-  border-radius: 9999px;
-  flex-shrink: 0;
-}
-
-.title span svg {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  color: #ffffff;
-  height: 1rem;
-  width: 1rem;
-}
-
-.title-text {
-  margin: 0 0 0 0.6rem;
-  color: #374151;
-  font-size: 18px;
-  font-weight: 600;
-}
-
-.percent {
-  margin: 0 0 0 auto;
-  color: #02972f;
-  font-weight: 600;
-  font-size: 14px;
-  display: flex;
-  align-items: center;
-  gap: 2px;
-}
-
-.data {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-}
-
-.data p {
-  margin-top: 1rem;
-  margin-bottom: 1rem;
-  color: #1F2937;
-  font-size: 2.25rem;
-  line-height: 2.5rem;
-  font-weight: 700;
-  text-align: left;
-}
-
-.data .range {
-  position: relative;
-  background-color: #E5E7EB;
-  width: 100%;
-  height: 0.5rem;
-  border-radius: 0.25rem;
-  overflow: hidden;
-}
-
-.data .range .fill {
-  position: absolute;
-  top: 0;
-  left: 0;
-  background-color: #10B981;
-  height: 100%;
-  border-radius: 0.25rem;
-}
-
-/* Kartlara özel çubuk doluluk oranları */
-.fill-salon {
-  width: 30%;
-}
-
-.fill-uye {
-  width: 80%;
-}
-
-.fill-egitmen {
-  width: 55%;
-}
-
-/* Bugünün Ders Programı Tablosu */
-.schedule-section h2 {
-  margin: 0 0 14px 0;
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: #172b23;
-}
-
-.table-wrapper {
-  background-color: #ffffff;
-  border-radius: 16px;
-  padding: 8px 16px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
-  overflow-x: auto;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  text-align: left;
-}
-
-th, td {
-  padding: 13px 12px;
-  font-size: 0.95rem;
-}
-
-th {
-  color: #374151;
-  font-weight: 700;
-  border-bottom: 2px solid #e5e7eb;
-}
-
-td {
-  color: #1f2937;
-  border-bottom: 1px solid #f1f5f9;
-}
-
-tr:last-child td {
-  border-bottom: none;
+.stats strong {
+  font-size: 2rem
 }

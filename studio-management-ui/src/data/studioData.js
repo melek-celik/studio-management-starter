@@ -9,3 +9,11 @@ export const members = [
 ];
 
 export const trainers = ["Ece", "Deniz", "Mert", "İpek"];
+
+export const sessions= [
+  {
+    id:1,time: '17.00',
+    lesson: 'Reformer',
+    room:'Salon 1 ', trainer:'Ece'
+  }
+];
